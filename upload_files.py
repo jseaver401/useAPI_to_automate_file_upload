@@ -3,7 +3,7 @@ import requests
 
 #set variables including API key rather than cut and pasting long string into body of code 
 api_url = "https://clamav-ui.com/api/v1/scan"
-api_key = "eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJpcCI6IjE3Mi4xNy4wLjE3NSIsImhvc3RuYW1lIjoiY2xhbWF2LXVpLmNvbSIsImlhdCI6MTc2MTE3NDA1NiwiZXhwIjoxNzYxMTc3NjU2LCJpc3MiOiJDbGFtQVYifQ.iumntwzsDA1_9rBjkgUw4sGB13ty9v0Bz2C130bvUnoocT1Psn-50buNazHtFmbWWQ5OpR_Pe9EqQQpwS3x03g"
+api_key = "my API Key"
 directory = "/home/bruce/Desktop/suspicious-files"
 log_file = "upload_log.txt"
 
@@ -34,4 +34,5 @@ for filename in os.listdir(directory):
 
 # End log
 with open(log_file, "a") as log:
+
     log.write("Upload finished\n")
