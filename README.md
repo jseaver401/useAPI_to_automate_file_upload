@@ -3,6 +3,6 @@ Project for lab. Script uses an API and automatically uploads files to be scanne
 
 I want to note that there are two things "wrong" with this script.
 
-First, the API key is hard coded into the script. This is a bad idea. Normally I would set the API key as an environment variable and use that. I did it this way here because I was working in a vitual environment and it was part of a CTF, so I was working quick and dirty. There was no need to take the extra steps.
+First, the API key is just listed with a place holder. In the original script I had hard coded the key. This is bad practice and insecure. I did that only because this was for a CTF challenge so security was not an issue. In a real application I woudl never hard code a key. 
 
 Second, I have the certificate verification set to false. Same reasoning. In a real world scenario I would make sure to use proper validation. 
